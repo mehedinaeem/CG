@@ -17,8 +17,10 @@ int main() {
 
     int gd = DETECT, gm;
     initgraph(&gd, &gm, "");
+    initwindow(getmaxwidth(), getmaxheight(), "DDA Line Drawing");
     for (int i = 0; i <= steps; ++i) {
         putpixel(round(x), round(y), WHITE);
+        cout << "(" << round(x) << ", " << round(y) << ")" << endl;
         x += dx;
         y += dy;
     }
